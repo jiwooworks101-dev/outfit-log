@@ -1,7 +1,7 @@
 /* Outfit Log 서비스 워커: 앱 파일을 기기에 담아 두어 인터넷이 없어도 열리게 함.
    앱 파일을 고쳐 올릴 때는 VERSION 을 바꿔야 휴대폰에도 새 파일이 반영됨.
    (기록·사진은 이 파일과 상관없이 브라우저 저장소에 있음) */
-const VERSION = "outfit-log-2026-12-11";
+const VERSION = "outfit-log-2026-12-11b";
 const FILES = [
   "./",
   "./outfit-log.html",
