@@ -90,7 +90,7 @@ function renderWish(listOnly) {
 $id("wish-search").innerHTML = searchBox("wishQ", "위시 검색", "제품명, 브랜드, 구입처, 색상, 메모로 검색");
 const wishSearchLater = debounce(() => renderWish(true), SEARCH_DELAY_MS);
 delegate($id("view-wish"), {
-  smode: setShopMode,
+  smode: (btn) => setShopMode(btn), // app.js 에 있는 함수라 누를 때 찾음
   clearQ,
   wishQ: onSearch((v) => (S.wishQ = v), wishSearchLater),
   wAdd: () => openWishEditor(null),
@@ -680,7 +680,7 @@ function openOrderEditor(id) {
 }
 
 delegate($id("view-order"), {
-  smode: setShopMode,
+  smode: (btn) => setShopMode(btn), // app.js 에 있는 함수라 누를 때 찾음
   link() {},
   // 배송조회: 링크는 그대로 열리고, 조회 화면에 번호가 비어 있을 때 붙여 넣을 수 있게 운송장 번호를 복사해 둠
   track(a) {
